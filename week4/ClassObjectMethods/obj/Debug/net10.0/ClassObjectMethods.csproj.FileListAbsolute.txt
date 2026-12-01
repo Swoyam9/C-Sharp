@@ -1,0 +1,14 @@
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.deps.json
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.runtimeconfig.json
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.dll
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/bin/Debug/net10.0/ClassObjectMethods.pdb
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.GeneratedMSBuildEditorConfig.editorconfig
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.AssemblyInfoInputs.cache
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.AssemblyInfo.cs
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.csproj.CoreCompileInputs.cache
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.dll
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/refint/ClassObjectMethods.dll
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.pdb
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ClassObjectMethods.genruntimeconfig.cache
+/Users/swoyampradhan/Documents/C#/week4/ClassObjectMethods/obj/Debug/net10.0/ref/ClassObjectMethods.dll
